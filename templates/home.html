@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}
+Profile | Cyber Quest
+{% endblock %}
+
+{% block content %}
+
+<div>
+    <div>
+        <nav class="navbar">
+            <div class="nav-links">
+
+                <a href="/dashboard">Dashboard</a>
+
+                <a href="/profile">Profile</a>
+
+                <a href="{{ url_for('logout') }}" class="logout-btn">
+                    Logout
+                </a>
+
+            </div>
+        </nav>
+    </div>
+</div>
+
+{% endblock %}

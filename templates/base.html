@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Cyber Quest{% endblock %}</title>
+
+
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='logo.png') }}">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+
+    {% if session.get("user_id") %}
+
+    <a href="{{ url_for('logout') }}" class="logout-btn">
+        ⏻ Logout
+    </a>
+
+    {% endif %}
+
+    {% block content %}
+    {% endblock %}
+    {% if session.get("user_id")%}
+    <footer class="site-footer">
+
+        <div class="footer-left">
+            © 2026 Cyber Quest
+        </div>
+
+        <div class="footer-links">
+
+
+            <a href="http://127.0.0.1:8000//" target="_blank">
+                🌑 Dark Side
+            </a>
+
+
+        </div>
+
+    </footer>
+    {% endif %}
+
+
+    </nav>
+</body>
+
+</html>

@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+
+{% block title %}
+Profile | Cyber Quest
+{% endblock %}
+
+{% block content %}
+
+<img src="{{ url_for('static', filename='profile.jpg') }}" class="profile-photo">
+
+<body>
+    <a href="{{ url_for('change_password') }}" class="profile-btn">
+        Change Password
+    </a>
+    <h1>{{ username }}</h1>
+
+    <p>{{ bio }}</p>
+</body>
+
+<span class="role-badge">Red Team Apprentice</span>
+
+
+<div class="skills">
+    <span>Linux</span>
+    <span>Python</span>
+    <span>Flask</span>
+    <span>SQL</span>
+    <span>Web Security</span>
+</div>
+
+<div class="info-grid">
+    <div>
+        <h4>Rank</h4>
+        <p>Level 12</p>
+    </div>
+    <div>
+        <h4>Mission</h4>
+        <p>Web Exploitation</p>
+    </div>
+    <div>
+        <h4>Region</h4>
+        <p>Cyber Lab</p>
+    </div>
+    <div>
+        <h4>Status</h4>
+        <p>Active</p>
+    </div>
+</div>
+
+<div class="stat-card">
+    <h2>91%</h2>
+    <p>Linux Mastery</p>
+</div>
+
+<div class="stat-card">
+    <h2>88%</h2>
+    <p>Python Skill</p>
+</div>
+
+<div class="stat-card">
+    <h2>84%</h2>
+    <p>Security Score</p>
+</div>
+
+<h2>Learning Progress</h2>
+
+<div class="progress-item">
+    <span>Linux Fundamentals</span>
+    <div class="progress-bar">
+        <div style="width:95%"></div>
+    </div>
+</div>
+
+<div class="progress-item">
+    <span>Python Automation</span>
+    <div class="progress-bar">
+        <div style="width:88%"></div>
+    </div>
+</div>
+
+<div class="progress-item">
+    <span>Flask Development</span>
+    <div class="progress-bar">
+        <div style="width:75%"></div>
+    </div>
+</div>
+
+<div class="progress-item">
+    <span>Database Security</span>
+    <div class="progress-bar">
+        <div style="width:62%"></div>
+    </div>
+</div>
+
+<h2>Achievements</h2>
+
+<div class="badges">
+    <div class="badge">🏆 Linux Explorer</div>
+    <div class="badge">🏆 Python Automation</div>
+    <div class="badge">🏆 Flask Builder</div>
+    <div class="badge">🏆 Security Fundamentals</div>
+</div>
+
+<div class="profile-banner"></div>
+{% endblock %}
